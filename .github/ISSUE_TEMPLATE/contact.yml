@@ -1,0 +1,24 @@
+name: 试用与联系
+description: 申请试用，反馈问题，或与作者交流。
+title: "[联系] "
+body:
+  - type: markdown
+    attributes:
+      value: "这里的内容公开可见。请勿填写邮箱、电话、API Key、账号密码或敏感资料。作者可以通过 GitHub 回复你。"
+  - type: dropdown
+    id: topic
+    attributes:
+      label: 联系目的
+      options:
+        - 申请试用
+        - 反馈问题
+        - 建议或交流
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: 想说的话
+      placeholder: 例如，希望从课堂截图里提取公式旁的说明文字。
+    validations:
+      required: true
